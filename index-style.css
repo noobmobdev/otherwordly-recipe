@@ -1,0 +1,18 @@
+
+body {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: beige;
+    padding: 16px;
+}
+
+.title, .sub-title {
+    color: brown;
+}
+
+.menu .recipe-menu {
+    margin-bottom: 16px;
+}
+
+.recipe-menu a {
+    font-weight: 600;
+}
